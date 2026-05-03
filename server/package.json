@@ -1,0 +1,22 @@
+{
+  "name": "planty-server",
+  "version": "1.0.0",
+  "description": "Plant monitoring server with InfluxDB, Redis, and Gemini AI",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.51.0",
+    "@influxdata/influxdb3-client": "^2.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "redis": "^5.12.1",
+    "uuid": "^14.0.0"
+  }
+}
